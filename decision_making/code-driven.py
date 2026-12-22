@@ -69,6 +69,7 @@ async def main():
             "I was charged twice this month, can you help?",
             "My app keeps crashing after the latest update.",
             "What are your business hours?",
+            "I've eaten too much yoghurt"
         ]
 
         for message in messages:
